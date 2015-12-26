@@ -28,4 +28,14 @@ There are no pre-defined selections in the textboxes, it is completely freeform.
 
 #### Date Select
 The date select comes in the form of a Datepicker.
+
 ![](http://i.imgur.com/EH7TWx0.png)
+
+The Date select only selects dates. To select the time, the Period drop-down menu is used (explained above).
+
+#### Risk Assessment and Dissection Checkboxes
+Leaving the Risk Assessment box unchecked will result in an error, as it must be checked for the request to go through and be uploaded to the Calendar.
+Checking the Dissection box will ask for confirmation - leaving this box checked will add two additional reminders to your request - reminding the technicians of your experiment one day in advance via email and a pop-up reminder.
+
+#### Submit and Load Buttons
+Clicking Submit will check if all of the inputs are valid, and then uploads the data to the Calendar. On the first run of the program, an additional webpage may open which requests for access.
