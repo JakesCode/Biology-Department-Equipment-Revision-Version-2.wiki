@@ -39,4 +39,5 @@ Checking the Dissection box will ask for confirmation - leaving this box checked
 
 #### Submit and Load Buttons
 Clicking Submit will check if all of the inputs are valid, and then uploads the data to the Calendar. On the first run of the program, an additional webpage may open which requests for access. Please allow access, as the program cannot run without the permission to modify the Calendar in your name. Once Permission has been granted, you will be asked to enter a short "nickname" for your experiment. The "nickname" you provide forms the filename of the request, and is saved in a folder called "history" within the installation directory. You will then also have the option to view your newly created event within the Google Calendar website (to possibly make some small changes) or simply close the program.
+
 Clicking Load will allow you to browse the "history" folder and load in any previous experiments to either make changes, or send the same request again. (reminder - the date and risk assessment checkbox is not read-in or saved)
