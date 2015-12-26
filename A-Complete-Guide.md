@@ -48,7 +48,9 @@ Clicking Load will allow you to browse the "history" folder and load in any prev
 
 ###Scenario Walkthrough
 In this example, I have freshly installed the program.
+
 **Step One - Fill in all the information**
+
 The following is an example of a correctly filled form:
 
 ![](http://i.imgur.com/soF53XO.png)
