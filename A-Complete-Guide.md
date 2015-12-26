@@ -96,3 +96,11 @@ I am then alerted of the following:
 ![](http://i.imgur.com/byR054z.png)
 
 The date is not read in, and for security purposes, the "Risk Assessment" checkbox is also not saved/read in. **You must check this box yourself**.
+
+####**Step Six - Creating the new request**
+
+Now that the file has been read in, I can safely select a new date and check that a risk assessment has been carried out. For example, I have selected the 30th of December 2015 (represented as 30/12). I will then click "Submit" again, and the box to view my request in Google Calendar appears again. Clicking it shows me this:
+
+![](http://i.imgur.com/3OGmnfe.png)
+
+The new request has been created successfully, with the updated information.
