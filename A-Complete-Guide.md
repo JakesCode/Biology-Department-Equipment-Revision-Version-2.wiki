@@ -94,3 +94,5 @@ Let's say I wanted to do the Potato Osmosis experiment again, but wished to do i
 I am then alerted of the following:
 
 ![](http://i.imgur.com/byR054z.png)
+
+The date is not read in, and for security purposes, the "Risk Assessment" checkbox is also not saved/read in. **You must check this box yourself**.
