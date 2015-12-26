@@ -67,7 +67,7 @@ A window appears in my default browser (which is Chrome in this case) asking me 
 
 I am then presented with a Deny/Allow page. Please select Allow, and also take note that the app requests for permission to manage the Calendar. Whilst it is a shared Calendar, requests you submit are submitted in your name.
 
-**Step Four - Nicknaming **
+**Step Four - Nicknaming**
 
 ![](http://i.imgur.com/jQwMdRM.png)
 
