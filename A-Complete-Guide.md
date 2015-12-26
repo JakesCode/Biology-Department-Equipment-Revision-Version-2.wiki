@@ -104,3 +104,9 @@ Now that the file has been read in, I can safely select a new date and check tha
 ![](http://i.imgur.com/3OGmnfe.png)
 
 The new request has been created successfully, with the updated information.
+
+## Phone and Tablet Support
+In Version 3.0.3.3, tablet and phone support comes in the form of the Google Calendar app for Android and iOS.
+One such example of its usage is as follows:
+
+![](http://i.imgur.com/bsP18I9.png)
