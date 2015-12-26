@@ -110,3 +110,13 @@ In Version 3.0.3.3, tablet and phone support comes in the form of the Google Cal
 One such example of its usage is as follows:
 
 ![](http://i.imgur.com/bsP18I9.png)
+
+### Viewing details....
+
+![](http://i.imgur.com/03VlT1t.png)
+
+###...and editing them.
+
+![](http://i.imgur.com/TMgx8Xz.png)
+
+**Obviously, all changes made are synced with the real-time Google Calendar and are then made visible to everyone else. Events can also be deleted from your phone/tablet too.**
