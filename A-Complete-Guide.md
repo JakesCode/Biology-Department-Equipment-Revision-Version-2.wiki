@@ -35,6 +35,7 @@ The Date select only selects dates. To select the time, the Period drop-down men
 
 #### Risk Assessment and Dissection Checkboxes
 Leaving the Risk Assessment box unchecked will result in an error, as it must be checked for the request to go through and be uploaded to the Calendar.
+
 Checking the Dissection box will ask for confirmation - leaving this box checked will add two additional reminders to your request - reminding the technicians of your experiment one day in advance via email and a pop-up reminder.
 
 #### Submit and Load Buttons
