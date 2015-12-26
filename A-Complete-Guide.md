@@ -49,25 +49,25 @@ Clicking Load will allow you to browse the "history" folder and load in any prev
 ###Scenario Walkthrough
 In this example, I have freshly installed the program.
 
-**Step One - Fill in all the information**
+####**Step One - Fill in all the information**
 
 The following is an example of a correctly filled form:
 
 ![](http://i.imgur.com/soF53XO.png)
 
-**Step Two - Click Submit**
+####**Step Two - Click Submit**
 
 ![](http://i.imgur.com/0R3ozDc.png)
 
 A window appears in my default browser (which is Chrome in this case) asking me to select an account. I select my account.
 
-**Step Three - Validate**
+####**Step Three - Validate**
 
 ![](http://i.imgur.com/FYeOJg5.png)
 
 I am then presented with a Deny/Allow page. Please select Allow, and also take note that the app requests for permission to **manage the Calendar**. Whilst it is a shared Calendar, requests you submit are submitted **in your name**.
 
-**Step Four - Nicknaming**
+####**Step Four - Nicknaming**
 
 ![](http://i.imgur.com/jQwMdRM.png)
 
