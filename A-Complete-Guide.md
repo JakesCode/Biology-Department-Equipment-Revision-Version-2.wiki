@@ -16,3 +16,16 @@ BDER features the following inputs:
 * Dissection **|** _Checkbox_
 * Submit **|** _Button_
 * Load **|** _Button_
+
+
+***
+
+#### Teacher, Year Group, Groups and Period Selection
+These are in the form of drop-down menus with an already defined list of selections. The 'Teachers' menu includes the name and initials of the staff.
+
+#### Equipment and Hazcards Textbox
+There are no pre-defined selections in the textboxes, it is completely freeform.
+
+#### Date Select
+The date select comes in the form of a Datepicker.
+![](http://i.imgur.com/EH7TWx0.png)
