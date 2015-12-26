@@ -2,7 +2,7 @@
 ##For Version 3.2.0.0
 
 ### **On first glance**
-http://i.imgur.com/hUF1XL1.png
+![](http://i.imgur.com/hUF1XL1.png)
 BDER features the following inputs:
 * Teacher _Drop-Down_
 * Date Select _DatePicker_
