@@ -74,3 +74,12 @@ I am then presented with a Deny/Allow page. Please select Allow, and also take n
 I am told that the verification code has been received. In the "My Documents" folder on my computer, a folder called ".credentials" has been created, containing information about the fact I have allowed access to the Calendar from the program.
 
 Next, I am shown a box which asks me to enter a short, recognizable name for the practical.
+
+![](http://i.imgur.com/QA1USQc.png)
+
+The box closes, and I am then presented with another box:
+
+![](http://i.imgur.com/3eesa4w.png)
+
+Clicking "See the event...." will open the newly created event in my default browser.
+
