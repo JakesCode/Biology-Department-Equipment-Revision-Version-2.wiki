@@ -90,3 +90,7 @@ Clicking "See the event...." will open the newly created event in my default bro
 Let's say I wanted to do the Potato Osmosis experiment again, but wished to do it with three groups instead, and a week later. I would simply click "Load", and select the file I created earlier:
 
 ![](http://i.imgur.com/zXKsfdq.png)
+
+I am then alerted of the following:
+
+![](http://i.imgur.com/byR054z.png)
