@@ -86,3 +86,6 @@ The box closes, and I am then presented with another box:
 Clicking "See the event...." will open the newly created event in my default browser.
 
 ####**Step Five - Saving and Loading**
+
+Let's say I wanted to do the Potato Osmosis experiment again, but wished to do it with three groups instead, and a week later. I would simply click "Load", and select the file I created earlier:
+
