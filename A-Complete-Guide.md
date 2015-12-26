@@ -1,5 +1,5 @@
 #QuikPractical/Biology-Department-Equipment-Requisition Complete Guide
-##For Version 3.2.0.0
+##For Version 3.3.0.0
 
 ### **On first glance**
 ![](http://i.imgur.com/hUF1XL1.png)
@@ -41,4 +41,36 @@ Checking the Dissection box will ask for confirmation - leaving this box checked
 #### Submit and Load Buttons
 Clicking Submit will check if all of the inputs are valid, and then uploads the data to the Calendar. On the first run of the program, an additional webpage may open which requests for access. Please allow access, as the program cannot run without the permission to modify the Calendar in your name. Once Permission has been granted, you will be asked to enter a short "nickname" for your experiment. The "nickname" you provide forms the filename of the request, and is saved in a folder called "history" within the installation directory. You will then also have the option to view your newly created event within the Google Calendar website (to possibly make some small changes) or simply close the program.
 
-Clicking Load will allow you to browse the "history" folder and load in any previous experiments to either make changes, or send the same request again. (reminder - the date and risk assessment checkbox is not read-in or saved)
+Clicking Load will allow you to browse the "history" folder and load in any previous experiments to either make changes, or send the same request again. (reminder - the date and risk assessment checkbox is not read-in or saved, to allow you to either select/confirm them yourself.)
+
+
+***
+
+###Scenario Walkthrough
+In this example, I have freshly installed the program.
+**Step One - Fill in all the information**
+The following is an example of a correctly filled form:
+
+![](http://i.imgur.com/soF53XO.png)
+
+**Step Two - Click Submit**
+
+![](http://i.imgur.com/0R3ozDc.png)
+
+A window appears in my default browser (which is Chrome in this case) asking me to select an account. I select my account.
+
+**Step Three - Validate**
+
+![](http://i.imgur.com/FYeOJg5.png)
+
+I am then presented with a Deny/Allow page. Please select Allow, and also take note that the app requests for permission to **manage the Calendar**. Whilst it is a shared Calendar, requests you submit are submitted in **your name**.
+
+**Step Four - Nicknaming **
+
+![](http://i.imgur.com/jQwMdRM.png)
+
+![](http://i.imgur.com/elkWqM9.png)
+
+I am told that the verification code has been received. In the "My Documents" folder on my computer, a folder called ".credentials" has been created, containing information about the fact I have allowed access to the Calendar from the program.
+
+Next, I am shown a box which asks me to enter a short, recognizable name for the practical.
